@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+Google Gemini API
+python-dotenv
